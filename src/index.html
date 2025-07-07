@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="/favicon.png" />
+    <title>Story App</title>
+
+    <!-- CSS Leaflet -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <!-- JS Leaflet -->
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <!-- GoogleFont -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+    
+    <script type="module" src="/scripts/index.js"></script>
+  </head>
+  <body>
+
+    <header>
+      <div class="main-header container">
+        <a class="brand-name" href="#/"><span>S</span>haring<span>A</span>pp</a>
+
+        <nav id="navigation-drawer" class="navigation-drawer">
+          <ul id="nav-list" class="nav-list">
+            <li><a href="#/" class="home">Beranda</a></li>
+            <li><a href="#/add-story">Add Story</a></li> 
+            <li id="user-profile-container" class="user-container"></li>
+          </ul>
+        </nav>        
+
+        <button id="drawer-button" class="drawer-button">☰</button>
+      </div>
+
+      <div id="account-popup" class="user-info-popup" style="display: none;">
+        <h3>Login Account</h3>
+        <label>ID (12 karakter):
+          <input id="acc-id" maxlength="12" />
+        </label>
+        <label>Nama:
+          <input id="acc-nama" maxlength="75" />
+        </label>
+        <label>Email:
+          <input id="acc-email" maxlength="50" />
+        </label>
+        <label>No HP:
+          <input id="acc-nohp" maxlength="13" />
+        </label>
+        <label>Ketertarikan:
+          <textarea id="acc-ketertarikan"></textarea>
+        </label>
+        <div style="margin-top: 10px;">
+          <button id="acc-simpan" class="user-info-button">Edit</button>
+          <button id="acc-batal" class="user-info-button">Batal</button>
+        </div>
+      </div>
+
+
+    </header>
+
+    <main id="main-content" class="main-content"></main>
+  </body>
+</html>
